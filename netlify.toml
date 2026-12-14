@@ -1,0 +1,4 @@
+# The live AssetsMark website is the static one-page site in /site.
+[build]
+  command = "echo 'Publishing static AssetsMark site'"
+  publish = "site"
